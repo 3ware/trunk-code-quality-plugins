@@ -4,6 +4,7 @@ knowledge_base:
     enabled: true
 reviews:
   path_filters:
+    - .github/**
     - configs/**
     - linters/**
     - scripts/**
