@@ -1,0 +1,10 @@
+inheritance: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+reviews:
+  path_filters:
+    - configs/**
+    - linters/**
+    - scripts/**
+    - plugin.yaml

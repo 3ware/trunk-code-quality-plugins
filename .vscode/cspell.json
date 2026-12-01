@@ -13,6 +13,7 @@
     "linters",
     "norc",
     "pinact",
+    "pipefail",
     "pullrequest",
     "rhysd",
     "sarif",

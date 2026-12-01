@@ -4,7 +4,7 @@
 /.github/README.md @3ware/repo-maintainers
 /.github/release-please-config.json @3ware/repo-maintainers
 /.github/release-please-manifest.json @3ware/repo-maintainers
-/.github/renovate.json @3ware/repo-maintainers
+/.github/renovate.json5 @3ware/repo-maintainers
 /.github/zizmor.yaml @3ware/repo-maintainers
 /.vscode/** @3ware/repo-maintainers
 /CHANGELOG.md @3ware/repo-maintainers
