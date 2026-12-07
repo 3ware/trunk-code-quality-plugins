@@ -4,7 +4,6 @@ on:
   schedule:
     # On the first day of every month @ 8am
     - cron: 0 8 1 * *
-  workflow_dispatch: {}
 
 permissions: {}
 

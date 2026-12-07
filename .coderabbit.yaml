@@ -4,7 +4,11 @@ knowledge_base:
     enabled: true
 reviews:
   path_filters:
-    - .github/**
+    - .github/CODEOWNERS
+    - .github/README.md
+    - .github/workflows/pull-request-ci.yaml
+    - .coderabbit.yaml
+    - default.json
     - configs/**
     - linters/**
     - scripts/**
