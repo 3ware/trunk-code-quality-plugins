@@ -6,6 +6,7 @@
   "words": [
     "actionlock",
     "chazypro",
+    "coderabbit",
     "commitlint",
     "commitlintrc",
     "jsonvet",
@@ -13,6 +14,7 @@
     "linters",
     "norc",
     "pinact",
+    "pipefail",
     "pullrequest",
     "rhysd",
     "sarif",
