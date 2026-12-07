@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/3ware/trunk-code-quality-plugins/compare/v1.3.1...v1.3.2) (2026-12-07)
+
+
+### Dependencies
+
+* **plugin:** upgrade trunk ([#18](https://github.com/3ware/trunk-code-quality-plugins/issues/18)) ([3ba585a](https://github.com/3ware/trunk-code-quality-plugins/commit/3ba585aad406df4f009d858bdb53f989d960cd78))
+
 ## [1.3.1](https://github.com/3ware/trunk-code-quality-plugins/compare/v1.3.0...v1.3.1) (2026-11-27)
 
 
