@@ -17,10 +17,12 @@ jobs:
             file: plugin.yaml
             prefix: "build(plugin): "
             branch: trunk-io/update-plugin
+            labels: review-required,trunk
           - id: trunk
             file: .trunk/trunk.yaml
-            prefix: "build(trunk): "
+            prefix: "ci(trunk): "
             branch: trunk-io/update-trunk
+            labels: auto-merge,trunk
     name: Trunk Upgrade (${{ matrix.id }})
     permissions:
       contents: read # Required by checkout step
@@ -53,7 +55,7 @@ jobs:
           arguments: --apply-to=${{ matrix.file }} --no-to-all
           branch-name: ${{ matrix.branch }}
           github-token: ${{ steps.app-token.outputs.token }}
-          labels: review-required,trunk
+          labels: ${{ matrix.labels }}
           lowercase-title: true
           prefix: ${{ matrix.prefix }}
           reviewers: chazypro
