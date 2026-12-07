@@ -34,6 +34,7 @@ jobs:
         actions
         config
         deps
+        plugin
         release
         renovate
         security
