@@ -1,6 +1,6 @@
 # Trunk Code Quality Plugins
 
-[![GitHub release](https://img.shields.io/github/release/3ware/trunk-code-quality-plugins?include_prereleases=&sort=semver&color=green)](https://github.com/3ware/trunk-code-quality-plugins/releases/) [![issues - workflows](https://img.shields.io/github/issues/3ware/trunk-code-quality-plugins)](https://github.com/3ware/trunk-code-quality-plugins/issues) [![CI](https://img.shields.io/github/actions/workflow/status/3ware/trunk-code-quality-plugins/pr-check.yaml?label=CI&logo=githubactions&logoColor=white)](https://github.com/3ware/trunk-code-quality-plugins/actions/workflows/pr-check.yaml)
+[![GitHub release](https://img.shields.io/github/release/3ware/trunk-code-quality-plugins?include_prereleases=&sort=semver&color=green)](https://github.com/3ware/trunk-code-quality-plugins/releases/) [![issues - workflows](https://img.shields.io/github/issues/3ware/trunk-code-quality-plugins)](https://github.com/3ware/trunk-code-quality-plugins/issues) [![CI](https://img.shields.io/github/actions/workflow/status/3ware/trunk-code-quality-plugins/pull-request-ci.yaml?label=CI&logo=githubactions&logoColor=white)](https://github.com/3ware/trunk-code-quality-plugins/actions/workflows/pull-request-ci.yaml)
 
 Shared [Trunk](https://docs.trunk.io/) configuration.
 
