@@ -24,6 +24,18 @@ This repository is a shared [Trunk](https://docs.trunk.io/) plugin for the 3ware
 - Keep `.github/README.md` and the per-linter READMEs aligned with `plugin.yaml` whenever linters, definitions, configs or actions change.
 - Use conventional pull request titles with a required scope (`actions`, `config`, `deps`, `plugin`, `release`, `renovate`, `security`, `trunk`). They become the squashed commit message and drive release-please release notes and version bumps.
 - Follow `.editorconfig` and keep changes focused on the requested linter, config or script.
+- Use British English spelling and grammar.
+
+### Code Ownership
+
+- CODEOWNERS assigns `@3ware/repo-maintainers` by default, with explicit exceptions for paths without a designated owner.
+- Keep the paths without a designated code owner in CODEOWNERS and the PR Check `path-filters` list in sync.
+
+### Linting and Formatting
+
+- Run `trunk check` to validate changes. Use `trunk fmt` to apply configured formatting when needed. The trunk executable is at `.trunk/tools/trunk` if it is not on `PATH`.
+- Keep repo-specific linter configs in `.trunk/configs/`, rather than the repository root.
+- For linters shared by Trunk and CodeRabbit, keep CodeRabbit’s tool disabled where Trunk owns the corresponding check.
 
 ## Project structure
 
