@@ -85,4 +85,4 @@ actions:
 # By sourcing this plugin, repos will enable these tools
 tools:
   enabled:
-    - gh@2.106.0
+    - gh@2.108.0
